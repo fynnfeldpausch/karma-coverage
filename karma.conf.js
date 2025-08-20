@@ -35,15 +35,15 @@ module.exports = function (config) {
           branches: 80,
           functions: 80,
           lines: 80,
-        },
-        overrides: {
-          'src/app/app.ts': {
-            statements: 0,
-            branches: 0,
-            functions: 0,
-            lines: 0,
+          overrides: {
+            'src/app/app.ts': {
+              statements: 0,
+              branches: 0,
+              functions: 0,
+              lines: 0,
+            }
           }
-        }
+        },
       }
     },
     reporters: ['progress', 'kjhtml'],
